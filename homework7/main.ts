@@ -6,7 +6,7 @@ import {
     titleValidator,
     categoryCheck,
     summaryTextValidator
-} from './requestUtils.ts';
+} from './requestUtils';
 
 const allowedCategories = ["bug", "change request"];
 
