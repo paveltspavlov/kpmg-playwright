@@ -9,7 +9,7 @@ build/
 
 # Playwright
 /test-results/
-/playwright-report/
+
 /playwright/.cache/
 /blob-report/
 
@@ -27,6 +27,7 @@ yarn-error.log*
 .idea/
 .DS_Store
 Thumbs.db
+.remember
 
 # Test coverage
 coverage/
